@@ -1,0 +1,97 @@
+{
+  "id": "transcript-slim",
+  "name": "Transcript Slim",
+  "description": "Slim persistent transcripts for bulky structured tool results without changing the current-turn reasoning payload.",
+  "version": "0.2.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "artifactRoot": {
+        "type": "string",
+        "description": "Optional absolute directory for persisted slim artifacts. Defaults to ~/.openclaw/artifacts/transcript-slim."
+      },
+      "webSearch": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "maxInlineResults": { "type": "number" },
+          "maxSnippetChars": { "type": "number" }
+        }
+      },
+      "sessions": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "maxInlineItems": { "type": "number" }
+        }
+      },
+      "bitable": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "maxInlineRecords": { "type": "number" },
+          "maxFieldNames": { "type": "number" }
+        }
+      },
+      "read": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "previewChars": { "type": "number" }
+        }
+      },
+      "exec": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "previewChars": { "type": "number" }
+        }
+      },
+      "process": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "previewChars": { "type": "number" }
+        }
+      },
+      "edit": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "previewChars": { "type": "number" }
+        }
+      },
+      "memorySearch": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": { "type": "boolean" },
+          "thresholdChars": { "type": "number" },
+          "maxInlineResults": { "type": "number" },
+          "maxSnippetChars": { "type": "number" }
+        }
+      }
+    }
+  },
+  "uiHints": {
+    "artifactRoot": {
+      "label": "Artifact root",
+      "help": "Absolute directory for compacted transcript artifacts."
+    }
+  }
+}

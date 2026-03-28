@@ -1,0 +1,47 @@
+{
+  "name": "@lxsdsd/openclaw-transcript-slim-plugin",
+  "version": "0.2.0",
+  "description": "Slim bulky persisted OpenClaw tool results into compact summaries plus artifact files for long-running sessions.",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "src",
+    "README.md",
+    "openclaw.plugin.json"
+  ],
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "token-optimization",
+    "transcript",
+    "session-history"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxsdsd/openclaw-transcript-slim-plugin.git"
+  },
+  "homepage": "https://github.com/lxsdsd/openclaw-transcript-slim-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/lxsdsd/openclaw-transcript-slim-plugin/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.24"
+  },
+  "devDependencies": {
+    "openclaw": "^2026.3.24",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
